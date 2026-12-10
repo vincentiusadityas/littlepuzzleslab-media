@@ -1,12 +1,12 @@
 {
  "timezone": "Australia/Sydney",
- "note": "Restock queue for Buffer (YouTube Shorts, TikTok, Instagram Reels). Each channel holds max 10 scheduled posts.",
+ "note": "Restock queue for Buffer (YouTube Shorts, TikTok, Instagram Reels). Each channel holds max 10 scheduled posts. Video URLs are pinned to a commit so each version has its own link; the videos include music.",
  "posts": [
   {
    "id": "lc00",
    "dueAt": "2026-12-11T08:00:00+11:00",
    "file": "lab-crew/video/lc00-meet-the-lab-crew.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc00-meet-the-lab-crew.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc00-meet-the-lab-crew.mp4",
    "title": "Meet The Lab Crew 🐧🧩",
    "caption": "Meet The Lab Crew 🐧🧩 Pebble hosts, Nub makes the mistakes and Tilly races the clock. A new puzzle every day: can you beat them? Follow along 👇\nPrintable puzzle packs for ages 5–11+: link in bio.\n#thelabcrew #puzzlechallenge #braingames #printablesforkids #kidsactivities"
   },
@@ -14,7 +14,7 @@
    "id": "lc01",
    "dueAt": "2026-12-11T11:00:00+11:00",
    "file": "lab-crew/video/lc01-nubs-mistake.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc01-nubs-mistake.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc01-nubs-mistake.mp4",
    "title": "Nub says he's finished... find his mistake 👀",
    "caption": "Nub says he's finished... but there's one mistake. Can you find it? 👀 Comment the square (like A1) 👇\nPrintable Space Sudoku packs for ages 5–11+: link in bio.\n#sudoku #puzzlechallenge #braingames #sudokuforkids #printablesforkids"
   },
@@ -22,7 +22,7 @@
    "id": "fta01",
    "dueAt": "2026-12-11T19:00:00+11:00",
    "file": "find-them-all/video/fta01-7-pebbles-illustrated.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta01-7-pebbles-illustrated.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta01-7-pebbles-illustrated.mp4",
    "title": "Find all 7 Pebbles hiding in space 🐧",
    "caption": "7 Pebbles are hiding in space 🐧🚀 How many did you find before time ran out? Comment a number 👇\n#findthem #hiddenobject #puzzlechallenge #braingames #printablesforkids"
   },
@@ -30,7 +30,7 @@
    "id": "lc02",
    "dueAt": "2026-12-12T11:00:00+11:00",
    "file": "lab-crew/video/lc02-odd-one-out.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc02-odd-one-out.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc02-odd-one-out.mp4",
    "title": "One Pebble is winking. Which square? 😉",
    "caption": "One Pebble is winking 😉 Which square? Comment it below 👇\nNew puzzle from The Lab Crew every day. Printable puzzle packs: link in bio.\n#oddoneout #puzzlechallenge #braingames #kidsactivities #printablesforkids"
   },
@@ -38,7 +38,7 @@
    "id": "fta02",
    "dueAt": "2026-12-12T19:00:00+11:00",
    "file": "find-them-all/video/fta02-7-pebbles-nasa-station.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta02-7-pebbles-nasa-station.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta02-7-pebbles-nasa-station.mp4",
    "title": "Find 7 Pebbles on a space station 🛰️",
    "caption": "7 Pebbles snuck onto a space station 🛰️ How many can you find? Comment a number 👇\nArtwork: NASA/MSFC\n#findthem #hiddenobject #nasa #braingames #puzzlechallenge"
   },
@@ -46,7 +46,7 @@
    "id": "lc03",
    "dueAt": "2026-12-13T11:00:00+11:00",
    "file": "lab-crew/video/lc03-nubs-mistake.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc03-nubs-mistake.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc03-nubs-mistake.mp4",
    "title": "Spot the wrong number before time runs out ⏱️",
    "caption": "Nub's done again. Spot the wrong number before the timer runs out ⏱️ Comment the square 👇\nPrintable Space Sudoku packs: link in bio.\n#sudoku #findthemistake #braingames #sudokuforkids #printablesforkids"
   },
@@ -54,7 +54,7 @@
    "id": "fta03",
    "dueAt": "2026-12-13T19:00:00+11:00",
    "file": "find-them-all/video/fta03-7-nubs-illustrated.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta03-7-nubs-illustrated.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta03-7-nubs-illustrated.mp4",
    "title": "Find all 7 Nubs 🧩",
    "caption": "Nub brought 6 friends who look exactly like him 🧩 How many Nubs can you spot? 👇\n#findthem #hiddenobject #puzzlechallenge #braingames #printablesforkids"
   },
@@ -62,7 +62,7 @@
    "id": "lc04",
    "dueAt": "2026-12-14T11:00:00+11:00",
    "file": "lab-crew/video/lc04-pebbles-daily-sudoku.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc04-pebbles-daily-sudoku.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc04-pebbles-daily-sudoku.mp4",
    "title": "Pebble's Daily Sudoku, Day 1 ⭐",
    "caption": "Pebble's Daily Sudoku, Day 1 ⭐ What number goes in the star? Comment your answer 👇\n21 puzzles like this in our Cadet Pack (ages 5–8): link in bio.\n#sudoku #dailypuzzle #braingames #sudokuforkids #screenfreeactivities"
   },
@@ -70,7 +70,7 @@
    "id": "fta04",
    "dueAt": "2026-12-14T19:00:00+11:00",
    "file": "find-them-all/video/fta04-7-tillys-nasa-cosmic-cliffs.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta04-7-tillys-nasa-cosmic-cliffs.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta04-7-tillys-nasa-cosmic-cliffs.mp4",
    "title": "Find 7 Tillys in a real Webb photo 🔭",
    "caption": "7 Tillys are hiding in a real Webb telescope photo 🔭 How many did you find? 👇\nBackground: NASA, ESA, CSA, STScI\n#findthem #hiddenobject #jameswebb #nasa #braingames"
   },
@@ -78,7 +78,7 @@
    "id": "lc05",
    "dueAt": "2026-12-15T11:00:00+11:00",
    "file": "lab-crew/video/lc05-odd-one-out.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc05-odd-one-out.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc05-odd-one-out.mp4",
    "title": "One Nub lost his antenna. Which square? 📡",
    "caption": "One Nub lost his antenna 📡 Which square? Comment it 👇\nNew puzzle from The Lab Crew every day. Printable puzzle packs: link in bio.\n#oddoneout #spotthedifference #braingames #kidsactivities #printablesforkids"
   },
@@ -86,7 +86,7 @@
    "id": "fta05",
    "dueAt": "2026-12-15T19:00:00+11:00",
    "file": "find-them-all/video/fta05-7-pebbles-nasa-ceres.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta05-7-pebbles-nasa-ceres.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta05-7-pebbles-nasa-ceres.mp4",
    "title": "Find 7 Pebbles on Ceres 🪐",
    "caption": "7 Pebbles landed on Ceres, a real dwarf planet photographed by NASA's Dawn spacecraft 🪐 How many can you find? 👇\nImage: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA\n#findthem #hiddenobject #nasa #braingames #puzzlechallenge"
   },
@@ -94,7 +94,7 @@
    "id": "lc06",
    "dueAt": "2026-12-16T11:00:00+11:00",
    "file": "lab-crew/video/lc06-pebbles-daily-sudoku.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc06-pebbles-daily-sudoku.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc06-pebbles-daily-sudoku.mp4",
    "title": "Pebble's Daily Sudoku, Day 2 ⭐",
    "caption": "Pebble's Daily Sudoku, Day 2 ⭐ Your kid might beat you to this one. What goes in the star? 👇\nCadet Pack (ages 5–8): link in bio.\n#sudoku #dailypuzzle #parentsvskids #sudokuforkids #printablesforkids"
   },
@@ -102,7 +102,7 @@
    "id": "fta06",
    "dueAt": "2026-12-16T19:00:00+11:00",
    "file": "find-them-all/video/fta06-7-nubs-nasa-launch-pad.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta06-7-nubs-nasa-launch-pad.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta06-7-nubs-nasa-launch-pad.mp4",
    "title": "Find 7 Nubs on the launch pad 🚀",
    "caption": "7 Nubs snuck onto the launch pad 🚀 How many can you spot before liftoff? 👇\nPhoto: NASA/Kim Shiflett\n#findthem #hiddenobject #nasa #rocketlaunch #braingames"
   },
@@ -110,7 +110,7 @@
    "id": "lc07",
    "dueAt": "2026-12-17T11:00:00+11:00",
    "file": "lab-crew/video/lc07-nubs-mistake.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc07-nubs-mistake.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc07-nubs-mistake.mp4",
    "title": "Nub's 6×6 has one mistake. Find it!",
    "caption": "Nub tried a 6×6 this time... and made one mistake. Find it! Comment the square 👇\nExplorer Pack (ages 8–11) has 21 printable 6×6 puzzles: link in bio.\n#sudoku #findthemistake #braingames #homeschool #printablesforkids"
   },
@@ -118,7 +118,7 @@
    "id": "fta07",
    "dueAt": "2026-12-17T19:00:00+11:00",
    "file": "find-them-all/video/fta07-7-tillys-nasa-orion-suits.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta07-7-tillys-nasa-orion-suits.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta07-7-tillys-nasa-orion-suits.mp4",
    "title": "Find 7 Tillys on real astronaut suits 🧡",
    "caption": "7 Tillys are hiding on real astronaut test suits 🧡 Orange on orange... how many can you find? 👇\nPhoto: NASA\n#findthem #hiddenobject #nasa #astronaut #braingames"
   },
@@ -126,7 +126,7 @@
    "id": "lc08",
    "dueAt": "2026-12-18T11:00:00+11:00",
    "file": "lab-crew/video/lc08-odd-one-out.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc08-odd-one-out.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc08-odd-one-out.mp4",
    "title": "One Tilly is surprised. Find her fast 😮",
    "caption": "One Tilly is surprised 😮 Find her fast and comment the square 👇\nNew puzzle from The Lab Crew every day. Printable puzzle packs: link in bio.\n#oddoneout #puzzlechallenge #braingames #kidsactivities #printablesforkids"
   },
@@ -134,7 +134,7 @@
    "id": "fta08",
    "dueAt": "2026-12-18T19:00:00+11:00",
    "file": "find-them-all/video/fta08-7-tillys-illustrated.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta08-7-tillys-illustrated.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta08-7-tillys-illustrated.mp4",
    "title": "Find all 7 Tillys 🧡",
    "caption": "7 Tillys are floating around the galaxy 🧡 How many can you find? Comment a number 👇\n#findthem #hiddenobject #puzzlechallenge #braingames #printablesforkids"
   },
@@ -142,7 +142,7 @@
    "id": "lc09",
    "dueAt": "2026-12-19T11:00:00+11:00",
    "file": "lab-crew/video/lc09-pebbles-daily-sudoku.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc09-pebbles-daily-sudoku.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc09-pebbles-daily-sudoku.mp4",
    "title": "Pebble's Daily Sudoku, Day 3 ⭐",
    "caption": "Pebble's Daily Sudoku, Day 3 ⭐ Bigger grid, same rules. What goes in the star? 👇\nExplorer Pack (ages 8–11): link in bio.\n#sudoku #dailypuzzle #braingames #homeschool #printablesforkids"
   },
@@ -150,7 +150,7 @@
    "id": "fta09",
    "dueAt": "2026-12-19T19:00:00+11:00",
    "file": "find-them-all/video/fta09-7-pebbles-illustrated.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta09-7-pebbles-illustrated.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta09-7-pebbles-illustrated.mp4",
    "title": "Find all 7 Pebbles 🐧",
    "caption": "Pebble is playing hide and seek in space again 🐧 How many Pebbles can you spot? 👇\n#findthem #hiddenobject #puzzlechallenge #braingames #printablesforkids"
   },
@@ -158,7 +158,7 @@
    "id": "lc10",
    "dueAt": "2026-12-20T11:00:00+11:00",
    "file": "lab-crew/video/lc10-nubs-mistake.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc10-nubs-mistake.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc10-nubs-mistake.mp4",
    "title": "Nub checked it twice. Still a mistake 🙈",
    "caption": "Nub checked it twice. There's still a mistake 🙈 Which square? 👇\nPrintable Space Sudoku packs: link in bio.\n#sudoku #findthemistake #braingames #sudokuforkids #printablesforkids"
   },
@@ -166,7 +166,7 @@
    "id": "fta10",
    "dueAt": "2026-12-20T19:00:00+11:00",
    "file": "find-them-all/video/fta10-7-nubs-illustrated.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/find-them-all/video/fta10-7-nubs-illustrated.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/find-them-all/video/fta10-7-nubs-illustrated.mp4",
    "title": "Find all 7 Nubs in 12 seconds ⏱️",
    "caption": "7 Nubs, one galaxy, 12 seconds ⏱️ How many did you find? 👇\n#findthem #hiddenobject #puzzlechallenge #braingames #printablesforkids"
   },
@@ -174,7 +174,7 @@
    "id": "lc11",
    "dueAt": "2026-12-21T11:00:00+11:00",
    "file": "lab-crew/video/lc11-odd-one-out.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc11-odd-one-out.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc11-odd-one-out.mp4",
    "title": "25 Pebbles, one is thinking 🤔",
    "caption": "Hardest one yet: 25 Pebbles, one is thinking 🤔 Comment the square 👇\nNew puzzle from The Lab Crew every day. Printable puzzle packs: link in bio.\n#oddoneout #puzzlechallenge #braingames #kidsactivities #printablesforkids"
   },
@@ -182,7 +182,7 @@
    "id": "lc12",
    "dueAt": "2026-12-21T19:00:00+11:00",
    "file": "lab-crew/video/lc12-pebbles-daily-sudoku.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc12-pebbles-daily-sudoku.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc12-pebbles-daily-sudoku.mp4",
    "title": "Pebble's Daily Sudoku, Day 4 ⭐",
    "caption": "Pebble's Daily Sudoku, Day 4 ⭐ Only sharp eyes get this one. What goes in the star? 👇\nAll three levels in the Space Sudoku Bundle: link in bio.\n#sudoku #dailypuzzle #braingames #homeschool #printablesforkids"
   },
@@ -190,7 +190,7 @@
    "id": "lc13",
    "dueAt": "2026-12-22T11:00:00+11:00",
    "file": "lab-crew/video/lc13-level-up.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc13-level-up.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc13-level-up.mp4",
    "title": "Sudoku that grows with your kid 🌱",
    "caption": "Sudoku that grows with your kid 🌱 Level 1 Cadet 4×4 (ages 5–8), Level 2 Explorer 6×6 (8–11), Level 3 Commander 9×9 (11+). Which level is your kid? Comment 1, 2 or 3 👇\nAll 3 levels in the Space Sudoku Bundle: link in bio.\n#sudokuforkids #learningthroughplay #homeschool #kidsactivities #printablesforkids"
   },
@@ -198,7 +198,7 @@
    "id": "lc14",
    "dueAt": "2026-12-22T19:00:00+11:00",
    "file": "lab-crew/video/lc14-parents-challenge.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc14-parents-challenge.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc14-parents-challenge.mp4",
    "title": "Parents: this one's for YOU 👀",
    "caption": "Parents, this one's for YOU 👀 It's made for ages 8–11... can you get the star in 10 seconds? Be honest in the comments 😅\nExplorer Pack (ages 8–11): link in bio.\n#parentsvskids #momlife #sudoku #braingames #homeschool"
   },
@@ -206,7 +206,7 @@
    "id": "lc15",
    "dueAt": "2026-12-23T11:00:00+11:00",
    "file": "lab-crew/video/lc15-hardest-one-yet.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc15-hardest-one-yet.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc15-hardest-one-yet.mp4",
    "title": "The hardest one yet: a full 9×9 ⭐",
    "caption": "The hardest one yet ⭐ A full 9×9. What goes in the star? Comment your answer, and follow for the reveal tomorrow 👀\nCommander Pack (ages 11+): link in bio.\n#sudoku #puzzlechallenge #braingames #sudokuforkids #printablesforkids"
   },
@@ -214,7 +214,7 @@
    "id": "lc17",
    "dueAt": "2026-12-23T19:00:00+11:00",
    "file": "lab-crew/video/lc17-fill-the-yellow-row.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc17-fill-the-yellow-row.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc17-fill-the-yellow-row.mp4",
    "title": "Fill the yellow row in 10 seconds 🟨",
    "caption": "Fill the yellow row in 10 seconds 🟨 Comment the full row 👇\nExplorer Pack (ages 8–11): link in bio.\n#sudokuforkids #puzzlechallenge #braingames #homeschool #printablesforkids"
   },
@@ -222,7 +222,7 @@
    "id": "lc16",
    "dueAt": "2026-12-24T11:00:00+11:00",
    "file": "lab-crew/video/lc16-answer-and-new-challenge.mp4",
-   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/lab-crew-videos/lab-crew/video/lc16-answer-and-new-challenge.mp4",
+   "url": "https://raw.githubusercontent.com/vincentiusadityas/littlepuzzleslab-media/b3a445c6ec09f4c09348fa55e54f6dc9a80e2780/lab-crew/video/lc16-answer-and-new-challenge.mp4",
    "title": "New star challenge: 10 seconds ⭐",
    "caption": "Yesterday's star was a 9 ✅ Did you get it? Now a new one: 10 seconds, what goes in the star? 👇\nExplorer Pack (ages 8–11): link in bio.\n#sudoku #puzzlechallenge #braingames #kidsactivities #printablesforkids"
   }
